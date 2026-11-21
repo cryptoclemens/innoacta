@@ -259,4 +259,54 @@ export const projects: Project[] = [
       href: '/contact',
     },
   },
+  {
+    slug: 'reportx',
+    name: { de: 'ReportX', en: 'ReportX', fr: 'ReportX', es: 'ReportX' },
+    category: {
+      de: 'Technik-Prüfung vor Beteiligungen',
+      en: 'Tech Due Diligence for Investors',
+      fr: 'Due diligence technique pour investisseurs',
+      es: 'Due diligence técnica para inversores',
+    },
+    description: {
+      de: 'Technik-Prüfungen von Startups mit KI-Schwerpunkt – geführt, belegt, als Bericht. ReportX führt Schritt für Schritt durch die Tech Due Diligence vor einer Beteiligung: Fragenkatalog je Branche einschließlich Regulatorik, Belegstufe zu jeder Antwort, Bewertung nach Noten und am Ende ein Prüfbericht als PDF. Für Business Angels, Investoren und Beteiligungsgesellschaften. Läuft auch ohne Netz, die Daten bleiben auf eigenem Server in Deutschland. Derzeit in Erprobung.',
+      en: 'Technical due diligence on AI-focused startups — guided, evidence-based, delivered as a report. ReportX leads step by step through the technical review ahead of an investment: a question catalogue per industry including regulation, an evidence level for every answer, graded scoring and a PDF report at the end. For business angels, investors and investment firms. Works offline too; data stays on our own server in Germany. Currently in trial use.',
+      fr: "Audits techniques de startups axées sur l’IA — guidés, étayés, restitués sous forme de rapport. ReportX guide pas à pas à travers la due diligence technique avant une prise de participation : catalogue de questions par secteur, réglementation comprise, niveau de preuve pour chaque réponse, notation et, à la fin, un rapport d’audit en PDF. Pour les business angels, les investisseurs et les sociétés de participation. Fonctionne aussi hors ligne ; les données restent sur notre propre serveur en Allemagne. Actuellement en phase d’essai.",
+      es: 'Auditorías técnicas de startups centradas en IA — guiadas, documentadas y entregadas como informe. ReportX guía paso a paso por la due diligence técnica previa a una inversión: catálogo de preguntas por sector, regulación incluida, nivel de evidencia para cada respuesta, evaluación por notas y, al final, un informe de auditoría en PDF. Para business angels, inversores y sociedades de inversión. Funciona también sin conexión; los datos permanecen en nuestro propio servidor en Alemania. Actualmente en fase de prueba.',
+    },
+    tags: ['Tech Due Diligence', 'Prüfbericht', 'Offline', 'Server in Deutschland'],
+    status: 'In Entwicklung',
+    // No `href` → detail page auto-generated at /reportx from the fields below.
+    // Kein öffentlicher Link zur Anwendung (nur mit Anmeldung) → CTA führt zum Kontakt.
+    seoDescription:
+      'ReportX führt Schritt für Schritt durch die Technik-Prüfung (Tech Due Diligence) eines Startups vor einer Beteiligung: Fragenkatalog je Branche, Belegstufe zu jeder Antwort, Bewertung nach Noten, Prüfbericht als PDF. Daten auf eigenem Server in Deutschland.',
+    hero: {
+      eyebrow: 'Produkt · Tech Due Diligence · In Erprobung',
+      titleLead: 'ReportX –',
+      titleAccent: 'Technik-Prüfungen von Startups mit KI-Schwerpunkt',
+      titleTail: '– geführt, belegt, als Bericht.',
+      intro:
+        'ReportX führt Schritt für Schritt durch eine Technik-Prüfung (Tech Due Diligence) vor einer Beteiligung: Fragenkatalog je Branche einschließlich Regulatorik, eine Frage pro Bildschirm mit Zeitführung, jede Antwort mit Belegstufe, Bewertung nach Noten und am Ende ein Prüfbericht als PDF. Für Business Angels, Investoren und Beteiligungsgesellschaften, die vor einer Entscheidung wissen wollen, ob die Technik eines Startups trägt.',
+    },
+    workflowHeading: 'So läuft eine Prüfung mit ReportX.',
+    workflow: [
+      { n: '01', title: 'Fragenkatalog wählen', desc: 'Je Branche ein eigener Fragenkatalog – Regulatorik eingeschlossen.' },
+      { n: '02', title: 'Frage für Frage prüfen', desc: 'Eine Frage pro Bildschirm, mit Zeitführung durch die gesamte Prüfung.' },
+      { n: '03', title: 'Antworten einstufen', desc: 'Jede Antwort erhält eine Belegstufe – belegt, vorgeführt oder nur behauptet – und eine Note.' },
+      { n: '04', title: 'Prüfbericht erhalten', desc: 'Am Ende steht ein Prüfbericht als PDF mit Kurzfassung und Detailteil.' },
+    ],
+    featuresHeading: 'Was ReportX ausmacht.',
+    features: [
+      { icon: 'Layers', title: 'Fragenkatalog je Branche', desc: 'Die Prüfung folgt einem Katalog, der zur Branche des Startups passt und die Regulatorik einschließt.' },
+      { icon: 'ShieldCheck', title: 'Belegstufe zu jeder Antwort', desc: 'Belegt, vorgeführt oder nur behauptet: Im Bericht ist zu jeder Antwort sichtbar, worauf sie sich stützt.' },
+      { icon: 'FileText', title: 'Prüfbericht als PDF', desc: 'Bewertung nach Noten, eine Kurzfassung für die Entscheidung und ein Detailteil zum Nachlesen.' },
+      { icon: 'Lock', title: 'Ohne Netz, Daten in Deutschland', desc: 'ReportX läuft auch ohne Netz. Die Daten bleiben auf eigenem Server in Deutschland.' },
+    ],
+    cta: {
+      heading: 'Interesse an ReportX?',
+      text: 'ReportX ist derzeit in Erprobung und nur mit Anmeldung nutzbar. Business Angels, Investoren und Beteiligungsgesellschaften schreiben uns gern.',
+      label: 'Kontakt aufnehmen',
+      href: '/contact',
+    },
+  },
 ]

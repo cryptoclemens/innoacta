@@ -49,6 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page('/optaimum',            0.8, 'monthly', '2026-09-09'),
     page('/souffleur',           0.8, 'monthly', '2026-09-09'),
     page('/kitalo',              0.8, 'monthly', '2026-09-09'),
+    page('/reportx',             0.8, 'monthly', '2026-11-21'),
     page('/autotodo',            0.7, 'monthly', '2026-09-09'),
 
     // OptAImum-Werkzeuge
