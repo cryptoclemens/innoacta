@@ -5,14 +5,14 @@ import { notFound } from 'next/navigation'
 import {
   CheckCircle2, ArrowLeft, ArrowRight, ExternalLink,
   Zap, Shield, ShieldCheck, Code2, CreditCard, Shuffle, Layers, Sparkles,
-  Rocket, Users, Bell, Lock, Globe, Cpu, Database, type LucideIcon,
+  Rocket, Users, Bell, Lock, Globe, Cpu, Database, FileText, type LucideIcon,
 } from 'lucide-react'
 import { projects, type Project } from '@/lib/projects'
 
 // lucide icon names allowed in project feature cards (extend as needed)
 const ICONS: Record<string, LucideIcon> = {
   Zap, Shield, ShieldCheck, Code2, CreditCard, Shuffle, Layers, Sparkles,
-  Rocket, Users, Bell, Lock, Globe, Cpu, Database,
+  Rocket, Users, Bell, Lock, Globe, Cpu, Database, FileText,
 }
 
 // Only projects WITHOUT a bespoke page get an auto-generated detail page here.
