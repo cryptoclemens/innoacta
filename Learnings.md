@@ -153,3 +153,19 @@ indexierbare Seite muss in der Sitemap stehen.
 Google wertet `lastmod` aus, solange die Angaben verlässlich sind. Pauschal auf
 das heutige Datum gesetzte Werte führen dazu, dass es sie für die ganze Domain
 ignoriert. `changefreq` und `priority` ignoriert Google ohnehin.
+
+### Direkt nach dem Deployment nicht live testen
+
+Kurz nach einem Cloudflare-Pages-Deployment antwortete `/api/kontakt` mit 405, eine CSS-Datei kam als HTML
+zurück, und `/blog/` zeigte noch den alten Stand. Eine gute Minute später war alles richtig. Live-Tests
+deshalb erst nach etwa 75 Sekunden starten und einen Fehlschlag wiederholen, bevor man ihn untersucht.
+
+### Der Next-Build prüft `functions/` nicht
+
+Syntaxfehler in einer Pages Function fallen in `next build` und `tsc` nicht auf. Vor jedem Deployment
+`node --test scripts/kontakt.test.mjs` laufen lassen.
+
+### Ein neuer Blogartikel braucht vier Stellen
+
+Seite unter `src/app/blog/`, Liste in `src/app/blog/page.tsx`, `src/app/sitemap.ts` und, wo passend,
+`relatedArticles` in `src/lib/i18n-pages.ts` (alle vier Sprachen).

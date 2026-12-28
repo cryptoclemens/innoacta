@@ -42,7 +42,7 @@ final abgenommen ist.
 - Keine Authentifizierung, kein CMS. Einziger Servercode: `functions/api/kontakt.js` (Cloudflare Pages
   Function) für das Kontaktformular (`components/sections/KontaktFormular.tsx`). Sie braucht
   `RESEND_API_KEY` im Pages-Projekt, getrennt für Preview und Production; neue Werte wirken erst nach
-  einem neuen Deployment. Test: `node --test scripts/kontakt.test.mjs`
+  einem neuen Deployment. Test: `node --test scripts/kontakt.test.mjs`, Einzelheiten: `docs/kontaktformular.md`
 
 ## Entwicklungsregeln
 
