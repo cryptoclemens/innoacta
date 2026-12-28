@@ -2,6 +2,7 @@
 import Link from 'next/link'
 import { Mail, MapPin, ExternalLink, FileText, Shield } from 'lucide-react'
 import { BOOKING_URL, SUPPORT_EMAIL } from '@/lib/brand'
+import KontaktFormular from '@/components/sections/KontaktFormular'
 import { usePageTranslation } from '@/lib/hooks/usePageTranslation'
 
 export default function ContactPage() {
@@ -21,6 +22,12 @@ export default function ContactPage() {
           <p className="text-gray-600 dark:text-gray-400 text-lg max-w-xl mx-auto">
             {ct.subtitle}
           </p>
+        </div>
+
+        {/* Kontaktformular (Terminbuchung steht weiter unten als eigene Karte) */}
+        <div className="glas rounded-[22px] p-6 sm:p-10 mb-6">
+          <h2 className="text-2xl font-extrabold text-gray-900 dark:text-white mb-6">{p.kontaktFormular.titel}</h2>
+          <KontaktFormular mitTermin={false} platzhalter="" />
         </div>
 
         {/* Contact Cards */}

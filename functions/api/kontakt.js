@@ -41,6 +41,7 @@ export function pruefe(daten) {
     email: zeile(daten.email, 254),
     nachricht: absatz(daten.nachricht, 4000),
     seite: zeile(daten.seite, 200),
+    sprache: ['de', 'en', 'fr', 'es'].includes(daten.sprache) ? daten.sprache : 'de',
   }
   const fehler = {}
   if (felder.name.length < 2) fehler.name = 'Bitte geben Sie Ihren Namen an.'
@@ -83,6 +84,7 @@ export async function onRequestPost({ request, env }) {
     `Firma:   ${felder.firma || '(keine Angabe)'}`,
     `E-Mail:  ${felder.email}`,
     `Seite:   ${felder.seite || '(unbekannt)'}`,
+    `Sprache: ${felder.sprache}`,
     '',
     felder.nachricht,
     '',

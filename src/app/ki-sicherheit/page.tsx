@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
-import { ArrowRight, CheckCircle2, Search, GitCompare, Scale, Plug, Lock, Bug, ShieldCheck, ClipboardCheck } from 'lucide-react'
-import { calButtonProps } from '@/components/layout/CalProvider'
+import { CheckCircle2, Search, GitCompare, Scale, Plug, Lock, Bug, ShieldCheck, ClipboardCheck } from 'lucide-react'
+import KontaktFormular from '@/components/sections/KontaktFormular'
 import { usePageTranslation } from '@/lib/hooks/usePageTranslation'
 
 const jsonLd = {
@@ -140,20 +140,14 @@ export default function KiSicherheitPage() {
           </section>
 
           {/* CTA */}
-          <section className="glas-dick rounded-[28px] p-10 text-center">
+          <section className="glas-dick rounded-[28px] p-6 sm:p-10">
             <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-3">
               {su.ctaH2}
             </h2>
-            <p className="text-gray-600 dark:text-gray-400 mb-6">
+            <p className="text-gray-600 dark:text-gray-400 mb-8">
               {su.ctaP}
             </p>
-            <button
-              {...calButtonProps}
-              className="inline-flex items-center gap-2 bg-brand-teal hover:bg-teal-600 text-white font-semibold px-8 py-3 rounded transition-colors cursor-pointer"
-            >
-              {su.ctaButton}
-              <ArrowRight size={16} />
-            </button>
+            <KontaktFormular />
           </section>
 
         </div>
