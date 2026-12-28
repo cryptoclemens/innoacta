@@ -296,6 +296,7 @@ const dePage = {
     ],
     relatedH2: 'Weiterführende Artikel',
     relatedArticles: [
+      { href: '/blog/penetrationstest-kmu-ki-angriffe', cat: 'KI & Sicherheit', title: 'Penetrationstest für KMU: Der Angreifer fragt keine KI um Erlaubnis' },
       { href: '/blog/ki-beratung-mittelstand', cat: 'KI & Strategie', title: 'KI-Beratung im Mittelstand: Geschäftsfeldentwicklung und -validierung mit KI' },
       { href: '/blog/wenn-ki-den-code-schreibt', cat: 'KI & Software', title: 'Wenn KI den Code schreibt: Leitplanken gegen die neue Wartungslast' },
     ],
@@ -640,6 +641,7 @@ const enPage: typeof dePage = {
     ],
     relatedH2: 'Further reading',
     relatedArticles: [
+      { href: '/blog/penetrationstest-kmu-ki-angriffe', cat: 'AI & Security', title: 'Penetration Testing for SMEs: Attackers Don’t Ask an AI for Permission' },
       { href: '/blog/ki-beratung-mittelstand', cat: 'AI & Strategy', title: 'AI Consulting for Mid-Market Companies: New Market Development and Validation with AI' },
       { href: '/blog/wenn-ki-den-code-schreibt', cat: 'AI & Software', title: 'When AI Writes the Code: Guardrails Against the New Maintenance Burden' },
     ],
@@ -984,6 +986,7 @@ const frPage: typeof dePage = {
     ],
     relatedH2: 'Pour aller plus loin',
     relatedArticles: [
+      { href: '/blog/penetrationstest-kmu-ki-angriffe', cat: 'IA & sécurité', title: 'Test d’intrusion pour les PME : l’attaquant ne demande pas la permission à une IA' },
       { href: '/blog/ki-beratung-mittelstand', cat: 'IA & stratégie', title: 'Conseil en IA pour les PME : développer et valider de nouveaux marchés avec l’IA' },
       { href: '/blog/wenn-ki-den-code-schreibt', cat: 'IA & logiciel', title: 'Quand l’IA écrit le code : des garde-fous contre la nouvelle charge de maintenance' },
     ],
@@ -1328,6 +1331,7 @@ const esPage: typeof dePage = {
     ],
     relatedH2: 'Lecturas recomendadas',
     relatedArticles: [
+      { href: '/blog/penetrationstest-kmu-ki-angriffe', cat: 'IA y seguridad', title: 'Pruebas de penetración para pymes: el atacante no le pide permiso a ninguna IA' },
       { href: '/blog/ki-beratung-mittelstand', cat: 'IA y estrategia', title: 'Consultoría de IA para la mediana empresa: desarrollo y validación de nuevos negocios con IA' },
       { href: '/blog/wenn-ki-den-code-schreibt', cat: 'IA y software', title: 'Cuando la IA escribe el código: barreras frente a la nueva carga de mantenimiento' },
     ],
