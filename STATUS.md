@@ -1,6 +1,6 @@
 # Status – Website innovation.today
 
-**Stand: 2026-09-09**
+**Stand: 2026-12-28**
 
 ## Live
 - **URL:** https://www.innovation.today (Cloudflare Pages, Auto-Deploy auf `main`)
@@ -8,6 +8,19 @@
   leiten pfaderhaltend per 301 auf die www-Form — siehe `docs/domains.md`
 - **Framework:** Next.js 14 Static Export
 - **Deployment:** Cloudflare Pages, Projekt `vencly` (Name bleibt: Deployment-Identität)
+
+- **Servercode:** nur `functions/api/kontakt.js` (Kontaktformular), siehe `docs/kontaktformular.md`
+
+## Zuletzt geliefert (2026-12-28) — PR #16, #17, #18
+
+- Blogartikel Penetrationstest für KMU, Kontaktformular auf drei Seiten, Datenschutzerklärung ergänzt
+- Live geprüft: Versand von allen drei Seiten kam im Postfach an
+
+Offen daraus:
+- [ ] Datenschutzerklärung Abschnitt 4 anwaltlich mitprüfen lassen
+- [ ] LinkedIn-Beitrag zum Artikel veröffentlichen (Clemens, von Hand)
+- [ ] Entscheiden, ob die Zusage „innerhalb von 24 Stunden“ auf `/contact/` bleibt
+- [ ] Formulartexte EN/FR/ES muttersprachlich gegenlesen lassen
 
 ## Abgeschlossen: Rebranding Vencly → innovation.today (2026-09-09)
 

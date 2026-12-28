@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-28 — Pentest-Artikel und Kontaktformular
+
+- **Neuer Blogartikel** `/blog/penetrationstest-kmu-ki-angriffe/`: „Penetrationstest für KMU: Der Angreifer
+  fragt keine KI um Erlaubnis“. Anlass war ein LinkedIn-Beitrag von Lukas Kahle samt Kommentaren. Zahlen im
+  Original geprüft (BSI-Lagebericht 2026, Bitkom Wirtschaftsschutz 2026). Verlinkt von `/ki-sicherheit/` (PR #16)
+- **Kontaktformular** unter dem Artikel (PR #17) sowie auf `/contact/` und `/ki-sicherheit/` in vier Sprachen
+  (PR #18). Erster Servercode der Website, siehe `docs/kontaktformular.md`
+- **Datenschutzerklärung** Abschnitt 4 um Formular und Resend ergänzt, Stand Dezember 2026; veraltete
+  Stand-Angabe auf der Kontaktseite berichtigt
+
 ## 2026-09-09 — Rebranding: vencly → innovation.today
 
 Der Markenauftritt heißt jetzt **innovation.today**. Rechtsträgerin bleibt

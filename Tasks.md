@@ -100,3 +100,9 @@
 - [ ] LinkedIn: Banner, Slogan, Beschreibung, Rebrand-Beitrag
 - [ ] Handelsregister-Vermerk „innovation.today" als Geschäftsbezeichnung
 - [ ] Markenanmeldung DPMA/EUIPO (Klassen 35 und 42)
+
+## Pentest-Artikel & Kontaktformular (2026-12-28) ✅
+- [x] Blogartikel `/blog/penetrationstest-kmu-ki-angriffe/` mit Article, FAQPage und BreadcrumbList JSON-LD
+- [x] Kontaktformular mit Pages Function und Resend, 7 Tests
+- [x] Formular auf `/contact/` und `/ki-sicherheit/` (DE/EN/FR/ES)
+- [x] Datenschutzerklärung ergänzt
