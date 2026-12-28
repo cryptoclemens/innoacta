@@ -282,7 +282,7 @@ export default function ArticlePage() {
             </ul>
             <div className="border-t border-gray-200 dark:border-white/15 pt-8">
               <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-5">Schreiben Sie uns</h3>
-              <KontaktFormular platzhalter="Zum Beispiel: Wir möchten unseren Online-Shop und die Zugänge von außen prüfen lassen." />
+              <KontaktFormular sprache="de" platzhalter="Zum Beispiel: Wir möchten unseren Online-Shop und die Zugänge von außen prüfen lassen." />
             </div>
           </div>
 

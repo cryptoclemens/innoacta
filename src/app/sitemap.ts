@@ -40,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page('/strategische-umsetzung',    0.9, 'monthly', '2026-09-09'),
     page('/ki-sicherheit',             0.9, 'monthly', '2026-12-28'),
     page('/ueber-uns',                 0.8, 'monthly', '2026-09-09'),
-    page('/contact',                   0.7, 'monthly', '2026-09-09'),
+    page('/contact',                   0.7, 'monthly', '2026-12-28'),
 
     // Projekte
     page('/projects',            0.8, 'monthly', '2026-09-09'),

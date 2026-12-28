@@ -302,7 +302,6 @@ const dePage = {
     ],
     ctaH2: 'Welche KI-Anwendung soll sicher in Betrieb gehen?',
     ctaP: 'Erzählen Sie uns, was geplant ist – wir sagen Ihnen ehrlich, wo die Risiken liegen.',
-    ctaButton: 'Erstgespräch vereinbaren',
   },
   projects: {
     eyebrow: 'Referenzprojekte',
@@ -314,6 +313,27 @@ const dePage = {
     statusInDev: 'In Entwicklung',
     ctaP: 'Haben Sie ein ähnliches Projekt in mind?',
     ctaButton: 'Gespräch vereinbaren',
+  },
+
+  kontaktFormular: {
+    titel: 'Schreiben Sie uns',
+    name: 'Name',
+    firma: 'Firma',
+    optional: '(optional)',
+    email: 'E-Mail',
+    nachricht: 'Worum geht es?',
+    platzhalter: 'Zum Beispiel: Wir möchten eine KI-Anwendung einführen und vorher prüfen lassen.',
+    fehlerName: 'Bitte geben Sie Ihren Namen an.',
+    fehlerEmail: 'Bitte prüfen Sie die E-Mail-Adresse.',
+    fehlerNachricht: 'Bitte schreiben Sie kurz, worum es geht.',
+    senden: 'Nachricht senden',
+    sendet: 'Wird gesendet …',
+    termin: 'Lieber direkt einen Termin buchen',
+    dankeTitel: 'Danke, Ihre Nachricht ist bei uns.',
+    dankeText: 'Wir melden uns per E-Mail bei Ihnen.',
+    fehlgeschlagen: 'Das hat leider nicht geklappt. Ihre Eingaben sind noch da. Versuchen Sie es bitte noch einmal oder schreiben Sie an',
+    hinweis: 'Wir nutzen Ihre Angaben nur, um Ihre Anfrage zu beantworten. Mehr dazu:',
+    datenschutz: 'Datenschutzerklärung',
   },
 
   contact: {
@@ -331,7 +351,7 @@ const dePage = {
     impressumLabel: 'Impressum',
     impressumNote: 'Angaben gemäß § 5 TMG',
     datenschutzLabel: 'Datenschutzerklärung',
-    datenschutzNote: 'Gemäß DSGVO, Stand Mai 2025',
+    datenschutzNote: 'Gemäß DSGVO, Stand Dezember 2026',
   },
 
   blog: {
@@ -647,7 +667,6 @@ const enPage: typeof dePage = {
     ],
     ctaH2: 'Which AI application should go live safely?',
     ctaP: 'Tell us what you are planning – we will tell you honestly where the risks are.',
-    ctaButton: 'Book a call',
   },
   projects: {
     eyebrow: 'Reference Projects',
@@ -659,6 +678,27 @@ const enPage: typeof dePage = {
     statusInDev: 'In Development',
     ctaP: 'Have a similar project in mind?',
     ctaButton: 'Start a conversation',
+  },
+
+  kontaktFormular: {
+    titel: 'Write to us',
+    name: 'Name',
+    firma: 'Company',
+    optional: '(optional)',
+    email: 'Email',
+    nachricht: 'What is it about?',
+    platzhalter: 'For example: We want to introduce an AI application and have it tested first.',
+    fehlerName: 'Please enter your name.',
+    fehlerEmail: 'Please check the email address.',
+    fehlerNachricht: 'Please tell us briefly what it is about.',
+    senden: 'Send message',
+    sendet: 'Sending …',
+    termin: 'Prefer to book a call directly',
+    dankeTitel: 'Thank you, we have received your message.',
+    dankeText: 'We will get back to you by email.',
+    fehlgeschlagen: 'Unfortunately that did not work. Your entries are still here. Please try again or write to',
+    hinweis: 'We use your details only to answer your enquiry. More information (in German):',
+    datenschutz: 'Privacy policy',
   },
 
   contact: {
@@ -676,7 +716,7 @@ const enPage: typeof dePage = {
     impressumLabel: 'Legal Notice',
     impressumNote: 'In accordance with § 5 TMG',
     datenschutzLabel: 'Privacy Policy',
-    datenschutzNote: 'In accordance with GDPR, as of May 2025',
+    datenschutzNote: 'In accordance with GDPR, as of December 2026',
   },
 
   blog: {
@@ -992,7 +1032,6 @@ const frPage: typeof dePage = {
     ],
     ctaH2: 'Quelle application d’IA doit être mise en service en toute sécurité ?',
     ctaP: 'Dites-nous ce que vous prévoyez – nous vous dirons honnêtement où se trouvent les risques.',
-    ctaButton: 'Prendre rendez-vous',
   },
   projects: {
     eyebrow: 'Projets de référence',
@@ -1004,6 +1043,27 @@ const frPage: typeof dePage = {
     statusInDev: 'En développement',
     ctaP: 'Vous avez un projet similaire en tête ?',
     ctaButton: 'Démarrer une conversation',
+  },
+
+  kontaktFormular: {
+    titel: 'Écrivez-nous',
+    name: 'Nom',
+    firma: 'Entreprise',
+    optional: '(facultatif)',
+    email: 'E-mail',
+    nachricht: 'De quoi s’agit-il ?',
+    platzhalter: 'Par exemple : nous voulons introduire une application d’IA et la faire tester au préalable.',
+    fehlerName: 'Veuillez indiquer votre nom.',
+    fehlerEmail: 'Veuillez vérifier l’adresse e-mail.',
+    fehlerNachricht: 'Veuillez décrire brièvement votre demande.',
+    senden: 'Envoyer le message',
+    sendet: 'Envoi en cours …',
+    termin: 'Réserver plutôt un rendez-vous',
+    dankeTitel: 'Merci, nous avons bien reçu votre message.',
+    dankeText: 'Nous vous répondrons par e-mail.',
+    fehlgeschlagen: 'L’envoi n’a malheureusement pas fonctionné. Vos données sont toujours là. Veuillez réessayer ou écrire à',
+    hinweis: 'Nous utilisons vos données uniquement pour répondre à votre demande. En savoir plus (en allemand) :',
+    datenschutz: 'Politique de confidentialité',
   },
 
   contact: {
@@ -1021,7 +1081,7 @@ const frPage: typeof dePage = {
     impressumLabel: 'Mentions légales',
     impressumNote: 'Conformément au § 5 TMG',
     datenschutzLabel: 'Politique de confidentialité',
-    datenschutzNote: 'Conformément au RGPD, en vigueur depuis mai 2025',
+    datenschutzNote: 'Conformément au RGPD, version de décembre 2026',
   },
 
   blog: {
@@ -1337,7 +1397,6 @@ const esPage: typeof dePage = {
     ],
     ctaH2: '¿Qué aplicación de IA debe ponerse en marcha con seguridad?',
     ctaP: 'Cuéntenos lo que tiene previsto – le diremos con honestidad dónde están los riesgos.',
-    ctaButton: 'Concertar una reunión',
   },
   projects: {
     eyebrow: 'Proyectos de referencia',
@@ -1349,6 +1408,27 @@ const esPage: typeof dePage = {
     statusInDev: 'En desarrollo',
     ctaP: '¿Tienes un proyecto similar en mente?',
     ctaButton: 'Iniciar una conversación',
+  },
+
+  kontaktFormular: {
+    titel: 'Escríbanos',
+    name: 'Nombre',
+    firma: 'Empresa',
+    optional: '(opcional)',
+    email: 'Correo electrónico',
+    nachricht: '¿De qué se trata?',
+    platzhalter: 'Por ejemplo: queremos introducir una aplicación de IA y probarla antes.',
+    fehlerName: 'Indique su nombre.',
+    fehlerEmail: 'Compruebe la dirección de correo electrónico.',
+    fehlerNachricht: 'Describa brevemente su consulta.',
+    senden: 'Enviar mensaje',
+    sendet: 'Enviando …',
+    termin: 'Prefiero reservar una cita',
+    dankeTitel: 'Gracias, hemos recibido su mensaje.',
+    dankeText: 'Le responderemos por correo electrónico.',
+    fehlgeschlagen: 'Lamentablemente no ha funcionado. Sus datos siguen aquí. Inténtelo de nuevo o escriba a',
+    hinweis: 'Usamos sus datos únicamente para responder a su consulta. Más información (en alemán):',
+    datenschutz: 'Política de privacidad',
   },
 
   contact: {
@@ -1366,7 +1446,7 @@ const esPage: typeof dePage = {
     impressumLabel: 'Aviso legal',
     impressumNote: 'Conforme al § 5 TMG',
     datenschutzLabel: 'Política de privacidad',
-    datenschutzNote: 'Conforme al RGPD, en vigor desde mayo de 2025',
+    datenschutzNote: 'Conforme al RGPD, versión de diciembre de 2026',
   },
 
   blog: {
