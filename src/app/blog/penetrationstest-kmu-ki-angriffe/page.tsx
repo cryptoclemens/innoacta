@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowLeft, ArrowRight, CheckCircle2 } from 'lucide-react'
-import { calButtonProps } from '@/components/layout/CalProvider'
+import KontaktFormular from '@/components/sections/KontaktFormular'
 
 const URL = 'https://www.innovation.today/blog/penetrationstest-kmu-ki-angriffe/'
 const HEADLINE = 'Penetrationstest für KMU: Der Angreifer fragt keine KI um Erlaubnis'
@@ -280,17 +280,16 @@ export default function ArticlePage() {
                 </li>
               ))}
             </ul>
-            <div className="flex flex-col sm:flex-row items-center gap-4">
-              <button
-                {...calButtonProps}
-                className="inline-flex items-center gap-2 bg-brand-navy hover:bg-brand-night dark:bg-brand-mint dark:hover:bg-white text-white dark:text-brand-navy font-semibold px-6 py-3 rounded transition-colors cursor-pointer"
-              >
-                Kostenlos besprechen <ArrowRight size={16} />
-              </button>
-              <Link href="/ki-sicherheit" className="inline-flex items-center gap-2 text-brand-teal dark:text-brand-mint hover:text-teal-400 font-medium transition-colors text-sm">
-                Unsere Leistung: KI & Sicherheit <ArrowRight size={14} />
-              </Link>
+            <div className="border-t border-gray-200 dark:border-white/15 pt-8">
+              <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-5">Schreiben Sie uns</h3>
+              <KontaktFormular platzhalter="Zum Beispiel: Wir möchten unseren Online-Shop und die Zugänge von außen prüfen lassen." />
             </div>
+          </div>
+
+          <div className="mt-8">
+            <Link href="/ki-sicherheit" className="inline-flex items-center gap-2 text-brand-teal dark:text-brand-mint hover:text-teal-400 font-medium transition-colors text-sm">
+              Unsere Leistung: KI & Sicherheit <ArrowRight size={14} />
+            </Link>
           </div>
         </div>
       </div>

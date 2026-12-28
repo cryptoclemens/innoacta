@@ -17,7 +17,7 @@ export default function DatenschutzPage() {
         <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white mt-3 mb-2">
           Datenschutzerklärung
         </h1>
-        <p className="text-xs text-gray-400 mb-10">Stand: Oktober 2026</p>
+        <p className="text-xs text-gray-400 mb-10">Stand: Dezember 2026</p>
 
         <div className="space-y-10 text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
 
@@ -92,11 +92,25 @@ export default function DatenschutzPage() {
           </section>
 
           <section>
-            <h2 className="text-base font-semibold text-gray-900 dark:text-white mb-3">4. Kontakt per E-Mail</h2>
+            <h2 className="text-base font-semibold text-gray-900 dark:text-white mb-3">4. Kontakt per E-Mail und Kontaktformular</h2>
             <p>
-              Wenn Sie uns per E-Mail kontaktieren, werden Ihre Angaben inklusive der mitgeteilten
+              Wenn Sie uns per E-Mail oder über ein Kontaktformular kontaktieren, werden Ihre Angaben inklusive der mitgeteilten
               personenbezogenen Daten zur Bearbeitung der Anfrage und für den Fall von Anschlussfragen gespeichert.
-              Eine Weitergabe dieser Daten ohne Ihre Einwilligung erfolgt nicht.
+              Eine Weitergabe dieser Daten ohne Ihre Einwilligung erfolgt nicht; davon ausgenommen sind die
+              nachfolgend genannten Dienstleister, die in unserem Auftrag tätig sind.
+            </p>
+            <p className="mt-2">
+              <strong className="text-gray-900 dark:text-white">Kontaktformular:</strong> Wir verarbeiten Ihren
+              Namen, Ihre E-Mail-Adresse, Ihre Nachricht, die Seite, von der aus Sie das Formular absenden, und,
+              falls angegeben, Ihre Firma. Die Angaben werden über unseren Hoster Cloudflare (siehe Abschnitt 2)
+              entgegengenommen und über den Versanddienst Resend (Resend, Inc., USA) als E-Mail an uns
+              zugestellt. Auf der Website selbst werden sie nicht gespeichert. Zum Schutz vor automatisierten
+              Einsendungen prüfen wir, wie viel Zeit zwischen dem Laden der Seite und dem Absenden liegt.
+            </p>
+            <p className="mt-2">
+              <strong className="text-gray-900 dark:text-white">Drittlandtransfer:</strong> Die Übermittlung an
+              Resend in die USA erfolgt auf Grundlage der EU-Standardvertragsklauseln, die Bestandteil des
+              Auftragsverarbeitungsvertrags sind (siehe Abschnitt 11).
             </p>
             <p className="mt-2">
               <strong className="text-gray-900 dark:text-white">Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f

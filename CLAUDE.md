@@ -39,7 +39,10 @@ final abgenommen ist.
 - Keine Google Fonts oder externen Font-Loads. **Nunito** ist die einzige
   Schrift, self-gehostet per `@font-face` in `globals.css` (WOFF2 unter
   `public/fonts/`), Preload im `<head>`. Keine zweite Schrift ergänzen.
-- Keine Authentifizierung, kein CMS, kein Backend
+- Keine Authentifizierung, kein CMS. Einziger Servercode: `functions/api/kontakt.js` (Cloudflare Pages
+  Function) für das Kontaktformular (`components/sections/KontaktFormular.tsx`). Sie braucht
+  `RESEND_API_KEY` im Pages-Projekt, getrennt für Preview und Production; neue Werte wirken erst nach
+  einem neuen Deployment. Test: `node --test scripts/kontakt.test.mjs`
 
 ## Entwicklungsregeln
 
