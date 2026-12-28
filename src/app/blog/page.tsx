@@ -14,6 +14,14 @@ const breadcrumbJsonLd = {
 
 const articles = [
   {
+    slug: 'penetrationstest-kmu-ki-angriffe',
+    category: 'KI & Sicherheit',
+    title: 'Penetrationstest für KMU: Der Angreifer fragt keine KI um Erlaubnis',
+    excerpt: 'Leistungsfähige KI lässt sich für wenige Dollar pro Stunde mieten, auch ohne Schutzregeln. Was das für die Datensicherheit in KMU heißt und was ein Penetrationstest leistet.',
+    readTime: '7 Min.',
+    date: '28. Dezember 2026',
+  },
+  {
     slug: 'wenn-ki-den-code-schreibt',
     category: 'KI & Software',
     title: 'Wenn KI den Code schreibt: Leitplanken gegen die neue Wartungslast',

@@ -38,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page('/venture-clienting',         0.9, 'monthly', '2026-09-09'),
     page('/geschaeftsfeldentwicklung', 0.9, 'monthly', '2026-09-09'),
     page('/strategische-umsetzung',    0.9, 'monthly', '2026-09-09'),
-    page('/ki-sicherheit',             0.9, 'monthly', '2026-10-24'),
+    page('/ki-sicherheit',             0.9, 'monthly', '2026-12-28'),
     page('/ueber-uns',                 0.8, 'monthly', '2026-09-09'),
     page('/contact',                   0.7, 'monthly', '2026-09-09'),
 
@@ -61,7 +61,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page('/optaimum/vm-setup',         0.7, 'monthly', '2026-09-09'),
 
     // Blog
-    page('/blog', 0.85, 'weekly', '2026-09-09'),
+    page('/blog', 0.85, 'weekly', '2026-12-28'),
+    page('/blog/penetrationstest-kmu-ki-angriffe',                 0.75, 'monthly', '2026-12-28'),
     page('/blog/wenn-ki-den-code-schreibt',                         0.75, 'monthly', '2026-10-05'),
     page('/blog/souffleur-ki-verhandlungscoach',                  0.75, 'monthly', '2026-09-09'),
     page('/blog/innovation-republic-kmu-innovation',               0.75, 'monthly', '2026-09-09'),
